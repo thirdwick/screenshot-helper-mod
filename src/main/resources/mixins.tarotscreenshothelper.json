@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "com.thirdwick.screenshothelper.mixin",
+  "refmap": "mixins.tarotscreenshothelper.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [],
+  "client": [
+    "ScreenShotHelperMixin"
+  ],
+  "server": []
+}

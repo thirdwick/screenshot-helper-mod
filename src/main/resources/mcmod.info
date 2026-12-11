@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "${id}",
+    "name": "${name}",
+    "description": "Client-side screenshot naming and management tools.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "clientSideOnly": true,
+    "serverSideOnly": false,
+    "dependencies": [
+      "oneconfig"
+    ],
+    "authorList": [
+      "Tarot"
+    ]
+  }
+]
